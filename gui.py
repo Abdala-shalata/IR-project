@@ -102,7 +102,7 @@ class IRSearchApp:
         )
         folder_btn.pack(side="left", padx=(0, 10))
 
-        self.folder_var = tk.StringVar(value=f"Dataset: {self.dataset_dir}  ({ir.N} docs)")
+        self.folder_var = tk.StringVar(value=f"Dataset: {os.path.basename(self.dataset_dir)} ({ir.N} docs)")
         tk.Label(options_frame, textvariable=self.folder_var, font=("Segoe UI", 9), bg="#f4f6f9", fg="#475569").pack(side="left", padx=(0, 15))
 
         tk.Label(options_frame, text="Mode:", font=("Segoe UI", 9, "bold"), bg="#f4f6f9", fg="#475569").pack(side="left", padx=(0, 5))
